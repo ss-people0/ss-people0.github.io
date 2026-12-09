@@ -1,0 +1,12 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.ssipeople.watchyourride",
+      "sha256_cert_fingerprints": [
+        "22:7C:2A:26:0C:A6:07:46:C4:39:AC:5D:37:7B:0E:80:5A:A1:07:B2:CE:B2:75:34:3A:1F:6A:41:F0:A9:7D:50"
+      ]
+    }
+  }
+]
